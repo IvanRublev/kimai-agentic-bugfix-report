@@ -1,17 +1,16 @@
 # Agentic fleet report - three bugs fixed in [Kimai](https://www.kimai.org), a PHP 8.2 project
 
-**Bottom line.** A fully autonomous Claude Sonnet 5 agent fleet at medium effort fixed three
-real upstream Kimai bugs in 2h 04m of wall clock and verified them live in 15m 28s. With 1h 50m
-of human ticket work and an estimated 7.6–10.2 hours of pull request review, the full cycle takes
-11.8–14.4 hours. A senior developer plus a QA engineer would need 187 hours,
-or 23 working days. Static measures show no unneeded abstraction and no new hard-to-read method
-in the code produced by the agentic fleet. The three-agent parallel work was orchestrated by
-[Kaizero](https://kaizero.sh) — Sensei and Supervisor for a fleet of coding agents.
+**Bottom line.** [Kaizero](https://github.com/IvanRublev/Kaizero) ran a fleet of Claude Sonnet 5 agents that fixed
+three real Kimai bugs about 11× faster and 11× cheaper than a senior developer and QA engineer
+working with AI copilots. The whole cycle took about 13 hours and €780, with human ticket work and
+pull request review included. The copilot team needs 148 hours, or 19 working days, and €9,108. A
+live QA session confirmed all 3 fixes. Static checks found no unneeded abstraction and no
+hard-to-read new methods.
 
 | Question | Answer | Evidence |
 |---|---|---|
 | Are the bugs fixed? | Yes, 3 of 3 | [qa-report.md](qa-report.md) |
-| How fast? | 11.8–14.4 hours, against 187 human hours | [times](#2-speed-for-2035-changed-lines-of-code) |
+| How fast? | 11.8–14.4 hours, against 148 hours with AI copilots | [times](#2-speed-for-2035-changed-lines-of-code) |
 | Is the code bloated or hard to read? | No, with two small caveats | [assessments](#4-code-bloat-and-readability) |
 
 ---
@@ -67,7 +66,7 @@ copied into both human columns.
 
 **How the fleet figures are built.** The agent times come from the Claude Code session logs,
 from the launch prompt to the final answer. A human launched the fleet with
-[Kaizero](https://kaizero.sh), which coordinated the agents from there on. No human attention
+[Kaizero](https://github.com/IvanRublev/Kaizero), which coordinated the agents from there on. No human attention
 was needed until the pull requests were ready, so the fleet column carries no unrecorded
 supervision time. Ticket work, implementation and QA take 1.83 + 2.07 + 0.26 = 4.16 hours.
 
